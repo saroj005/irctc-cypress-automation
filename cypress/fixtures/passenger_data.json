@@ -1,23 +1,23 @@
 {
-  "TRAIN_NO": "13185",
+  "TRAIN_NO": "19483",
   "TRAIN_COACH": "3A",
-  "TRAVEL_DATE": "24/08/2024",
-  "SOURCE_STATION": "SDAH",
+  "TRAVEL_DATE": "11/12/2026",
+  "SOURCE_STATION": "ADI",
   "BOARDING_STATION": null,
-  "DESTINATION_STATION": "DBG",
+  "DESTINATION_STATION": "MFP",
   "TATKAL": true,
   "PREMIUM_TATKAL": false,
   "UPI_ID_CONFIG": "",
   "PASSENGER_DETAILS": [
     {
-      "NAME": "Shivam Pandey",
-      "AGE": 26,
+      "NAME": "saroj kumar",
+      "AGE": 24,
       "GENDER": "Male",
       "SEAT": "No Preference",
       "FOOD": "No Food"
     },
     {
-      "NAME": "Shivam Dubey",
+      "NAME": "Deepak kumar",
       "AGE": 26,
       "GENDER": "Female",
       "SEAT": "No Preference",
