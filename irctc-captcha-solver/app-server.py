@@ -58,13 +58,13 @@ if __name__ == "__main__":
       "--host",
       type=str,
       default="0.0.0.0",
-      help="Host address to run the server on (default: www.irctc.co.in)",
+      help="Host address to run the server on (default: 0.0.0.0)",
   )
   parser.add_argument(
       "--port",
       type=int,
       default=5000,
-      help="Port to run the server on (default: 443)",
+      help="Port to run the server on (default: 5000)",
   )
   args = parser.parse_args()
 
